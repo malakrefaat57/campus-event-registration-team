@@ -1,2 +1,1 @@
-# campus-event-registration-team
-A simple cloud-based idea for improving university event registration.
+# Cloud Campus Event Registration
